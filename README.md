@@ -1,7 +1,7 @@
 # outils-scripts
 
 🟨 **Catégorie :** Utilitaires  
-📁 **Secteur :** Informatique — Outils & Scripts  
+📁 **Secteur :** Nouvelles catégories consolidées — Outils / Scripts  
 🔗 **Lien :** https://github.com/secouworld/outils-scripts
 
 ## Description
@@ -25,7 +25,7 @@ Collection de petits outils et scripts réutilisables.
 ## Classement et suivi
 
 - **Catégorie :** Utilitaires
-- **Secteur :** Informatique — Outils & Scripts
+- **Secteur :** Nouvelles catégories consolidées — Outils / Scripts
 - **Lien :** https://github.com/secouworld/outils-scripts
 - **Description :** Collection de petits outils et scripts réutilisables.
 

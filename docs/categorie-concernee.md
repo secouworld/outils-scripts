@@ -1,4 +1,4 @@
-# Informatique — Outils & Scripts
+# Nouvelles catégories consolidées — Outils / Scripts
 
 Collection de petits outils et scripts réutilisables.
 
