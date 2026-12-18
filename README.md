@@ -7,6 +7,10 @@
 ## Description
 Collection de petits outils et scripts réutilisables.
 
+## Outil disponible
+
+[`scripts/empreinte_sha256.py`](scripts/empreinte_sha256.py) calcule ou compare localement l'empreinte d'un fichier, sans le modifier. [Guide d'utilisation et limites](docs/EMPREINTE-SHA256.md).
+
 ## Domaines / Métiers / Consoles concernés
 - Automatisation et tâches de développement
 
@@ -20,7 +24,7 @@ Collection de petits outils et scripts réutilisables.
 - `assets/` : emplacement de ressources (Autre)
 
 ## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+L'outil SHA-256 est disponible; les autres scripts restent prévus.
 
 ## Classement et suivi
 
@@ -42,5 +46,5 @@ Collection de petits outils et scripts réutilisables.
 
 ## Statut
 
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
+L'outil SHA-256 ci-dessus est disponible; les autres fonctionnalités restent prévues.
 Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
