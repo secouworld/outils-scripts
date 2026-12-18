@@ -23,3 +23,5 @@ Une empreinte identique confirme que le fichier correspond à la valeur comparé
 Les fichiers et empreintes personnels peuvent être sensibles : ne pas les ajouter au dépôt public. L'outil ne détecte pas les modifications simultanées d'un fichier pendant sa lecture; fermer les applications qui l'écrivent avant la vérification.
 
 Documentation de la bibliothèque standard : [`hashlib`](https://docs.python.org/3/library/hashlib.html), consultée le 18 décembre 2026.
+
+Pour une variante PowerShell, voir également le [vérificateur du dépôt téléchargement](https://github.com/secouworld/telechargement/blob/main/scripts/Test-DownloadHash.ps1).
